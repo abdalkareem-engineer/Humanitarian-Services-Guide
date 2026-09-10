@@ -282,7 +282,7 @@ class _ServicesScreenState extends State<ServicesScreen> {
                 return ListView.separated(
                   padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
                   itemCount: services.length,
-                  separatorBuilder: (_, __) => const SizedBox(height: 10),
+                  separatorBuilder: (_, _) => const SizedBox(height: 10),
                   itemBuilder: (context, index) {
                     final service = services[index];
                     final category = categories.firstWhere(
@@ -325,7 +325,7 @@ class _ServicesScreenState extends State<ServicesScreen> {
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
         decoration: BoxDecoration(
-          color: isSelected ? chipColor.withOpacity(0.15) : Colors.white,
+          color: isSelected ? chipColor.withValues(alpha: 0.15) : Colors.white,
           borderRadius: BorderRadius.circular(20),
           border: Border.all(color: isSelected ? chipColor : Colors.grey.shade300),
         ),
@@ -406,7 +406,7 @@ class _ServiceListItem extends StatelessWidget {
                     width: 44,
                     height: 44,
                     decoration: BoxDecoration(
-                      color: category.color.withOpacity(0.12),
+                      color: category.color.withValues(alpha: 0.12),
                       shape: BoxShape.circle,
                     ),
                     child: Icon(category.icon, color: category.color),

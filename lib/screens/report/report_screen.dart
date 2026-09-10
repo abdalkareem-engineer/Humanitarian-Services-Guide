@@ -292,7 +292,7 @@ class _ReportScreenState extends State<ReportScreen> {
               child: Container(
                 padding: const EdgeInsets.symmetric(vertical: 12),
                 decoration: BoxDecoration(
-                  color: isSelected ? type.color.withOpacity(0.15) : Colors.white,
+                  color: isSelected ? type.color.withValues(alpha: 0.15) : Colors.white,
                   borderRadius: BorderRadius.circular(14),
                   border: Border.all(
                     color: isSelected ? type.color : Colors.grey.shade300,

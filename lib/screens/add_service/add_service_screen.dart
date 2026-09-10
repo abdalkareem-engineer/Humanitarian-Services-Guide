@@ -268,7 +268,7 @@ class _AddServiceScreenState extends State<AddServiceScreen> {
             width: 74,
             padding: const EdgeInsets.symmetric(vertical: 12),
             decoration: BoxDecoration(
-              color: isSelected ? category.color.withOpacity(0.15) : Colors.white,
+              color: isSelected ? category.color.withValues(alpha: 0.15) : Colors.white,
               borderRadius: BorderRadius.circular(14),
               border: Border.all(
                 color: isSelected ? category.color : Colors.grey.shade300,
@@ -321,7 +321,7 @@ class _AddServiceScreenState extends State<AddServiceScreen> {
       child: Container(
         padding: const EdgeInsets.symmetric(vertical: 12),
         decoration: BoxDecoration(
-          color: isSelected ? color.withOpacity(0.15) : Colors.white,
+          color: isSelected ? color.withValues(alpha: 0.15) : Colors.white,
           borderRadius: BorderRadius.circular(14),
           border: Border.all(color: isSelected ? color : Colors.grey.shade300, width: isSelected ? 2 : 1),
         ),
@@ -410,7 +410,7 @@ class _AddServiceScreenState extends State<AddServiceScreen> {
       child: Container(
         padding: const EdgeInsets.symmetric(vertical: 12),
         decoration: BoxDecoration(
-          color: isSelected ? _primaryBlue.withOpacity(0.1) : Colors.white,
+          color: isSelected ? _primaryBlue.withValues(alpha: 0.1) : Colors.white,
           borderRadius: BorderRadius.circular(14),
           border: Border.all(color: isSelected ? _primaryBlue : Colors.grey.shade300, width: isSelected ? 2 : 1),
         ),
@@ -439,9 +439,9 @@ class _AddServiceScreenState extends State<AddServiceScreen> {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
       decoration: BoxDecoration(
-        color: _primaryBlue.withOpacity(0.05),
+        color: _primaryBlue.withValues(alpha: 0.05),
         borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: _primaryBlue.withOpacity(0.4)),
+        border: Border.all(color: _primaryBlue.withValues(alpha: 0.4)),
       ),
       child: Row(
         children: [

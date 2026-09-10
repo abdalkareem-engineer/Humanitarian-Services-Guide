@@ -301,8 +301,8 @@ class MapScreenState extends State<MapScreen> {
                           point: LatLng(service.latitude, service.longitude),
                           radius: service.radiusMeters ?? 120,
                           useRadiusInMeter: true,
-                          color: Colors.red.withOpacity(0.18),
-                          borderColor: Colors.red.withOpacity(0.6),
+                          color: Colors.red.withValues(alpha: 0.18),
+                          borderColor: Colors.red.withValues(alpha: 0.6),
                           borderStrokeWidth: 2,
                         ),
                       )
@@ -390,7 +390,7 @@ class MapScreenState extends State<MapScreen> {
         color: Colors.white,
         borderRadius: BorderRadius.circular(10),
         boxShadow: [
-          BoxShadow(color: Colors.black.withOpacity(0.15), blurRadius: 6, offset: const Offset(0, 2)),
+          BoxShadow(color: Colors.black.withValues(alpha: 0.15), blurRadius: 6, offset: const Offset(0, 2)),
         ],
       ),
       child: Column(
@@ -523,7 +523,7 @@ class MapScreenState extends State<MapScreen> {
                 color: Colors.white,
                 borderRadius: BorderRadius.circular(20),
                 boxShadow: [
-                  BoxShadow(color: Colors.black.withOpacity(0.15), blurRadius: 20, offset: const Offset(0, 8)),
+                  BoxShadow(color: Colors.black.withValues(alpha: 0.15), blurRadius: 20, offset: const Offset(0, 8)),
                 ],
               ),
               child: Column(
@@ -572,7 +572,7 @@ class MapScreenState extends State<MapScreen> {
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
                     decoration: BoxDecoration(
-                      color: statusColor.withOpacity(0.12),
+                      color: statusColor.withValues(alpha: 0.12),
                       borderRadius: BorderRadius.circular(20),
                     ),
                     child: Text(

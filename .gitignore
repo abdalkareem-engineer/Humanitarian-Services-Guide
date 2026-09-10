@@ -44,3 +44,11 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 android/key.properties
+# Firebase - sensitive files
+android/app/google-services.json
+.firebaserc
+firebase.json
+firestore.indexes.json
+firestore.rules
+storage.rules
+functions/node_modules/

@@ -6,6 +6,7 @@ import '../../services/firestore_service.dart';
 import '../../models/service_model.dart';
 import '../../l10n/app_localizations.dart';
 import '../../widgets/language_toggle_button.dart';
+import '../../widgets/sign_out_button.dart';
 import '../../widgets/offline_banner.dart';
 
 /// Report screen: lets a signed-in user file a report against an
@@ -125,11 +126,12 @@ class _ReportScreenState extends State<ReportScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.tabReport),
-        actions: const [
-          Padding(
+        actions: [
+          const Padding(
             padding: EdgeInsets.only(right: 12),
             child: LanguageToggleButton(),
           ),
+          const SignOutButton(),
         ],
       ),
       body: SafeArea(
@@ -290,7 +292,7 @@ class _ReportScreenState extends State<ReportScreen> {
               child: Container(
                 padding: const EdgeInsets.symmetric(vertical: 12),
                 decoration: BoxDecoration(
-                  color: isSelected ? type.color.withValues(alpha: 0.15) : Colors.white,
+                  color: isSelected ? type.color.withOpacity(0.15) : Colors.white,
                   borderRadius: BorderRadius.circular(14),
                   border: Border.all(
                     color: isSelected ? type.color : Colors.grey.shade300,

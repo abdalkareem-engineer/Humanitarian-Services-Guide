@@ -269,6 +269,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get youAreOffline => 'أنت غير متصل — بنعرضلك آخر بيانات محفوظة';
 
   @override
+  String get signOut => 'تسجيل الخروج';
+
+  @override
+  String get confirmSignOutTitle => 'تسجيل الخروج؟';
+
+  @override
+  String get confirmSignOutMessage =>
+      'رح تحتاج تسجّل دخول من جديد لاستخدام التطبيق.';
+
+  @override
   String get approve => 'موافقة';
 
   @override

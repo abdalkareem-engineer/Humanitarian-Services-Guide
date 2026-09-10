@@ -96,6 +96,9 @@
   "reportSubmittedSuccess": "تم إرسال البلاغ بنجاح",
   "reportSubmittedOffline": "أنت غير متصل — رح يترسل البلاغ تلقائياً أول ما يرجع النت",
   "youAreOffline": "أنت غير متصل — بنعرضلك آخر بيانات محفوظة",
+  "signOut": "تسجيل الخروج",
+  "confirmSignOutTitle": "تسجيل الخروج؟",
+  "confirmSignOutMessage": "رح تحتاج تسجّل دخول من جديد لاستخدام التطبيق.",
 
   "approve": "موافقة",
   "reject": "رفض",

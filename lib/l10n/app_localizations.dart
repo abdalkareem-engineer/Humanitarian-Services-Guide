@@ -608,6 +608,24 @@ abstract class AppLocalizations {
   /// **'You\'re offline — showing saved data'**
   String get youAreOffline;
 
+  /// No description provided for @signOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign Out'**
+  String get signOut;
+
+  /// No description provided for @confirmSignOutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out?'**
+  String get confirmSignOutTitle;
+
+  /// No description provided for @confirmSignOutMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'ll need to log in again to use the app.'**
+  String get confirmSignOutMessage;
+
   /// No description provided for @approve.
   ///
   /// In en, this message translates to:

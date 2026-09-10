@@ -96,6 +96,9 @@
   "reportSubmittedSuccess": "Report submitted successfully",
   "reportSubmittedOffline": "You're offline — the report will be sent automatically once you're back online",
   "youAreOffline": "You're offline — showing saved data",
+  "signOut": "Sign Out",
+  "confirmSignOutTitle": "Sign out?",
+  "confirmSignOutMessage": "You'll need to log in again to use the app.",
 
   "approve": "Approve",
   "reject": "Reject",

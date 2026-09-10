@@ -8,6 +8,7 @@ import '../../models/service_model.dart';
 import '../../utils/category_options.dart';
 import '../../l10n/app_localizations.dart';
 import '../../widgets/language_toggle_button.dart';
+import '../../widgets/sign_out_button.dart';
 import '../../widgets/offline_banner.dart';
 
 /// Services list screen: search, filter by category, and see every
@@ -164,11 +165,12 @@ class _ServicesScreenState extends State<ServicesScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.tabServices),
-        actions: const [
-          Padding(
+        actions: [
+          const Padding(
             padding: EdgeInsets.only(right: 12),
             child: LanguageToggleButton(),
           ),
+          const SignOutButton(),
         ],
       ),
       body: Column(
@@ -211,7 +213,10 @@ class _ServicesScreenState extends State<ServicesScreen> {
                       icon: category.icon,
                       color: category.color,
                       isSelected: _selectedCategoryId == category.id,
-                      onTap: () => setState(() => _selectedCategoryId = category.id),
+                      onTap: () => setState(
+                        () => _selectedCategoryId =
+                            _selectedCategoryId == category.id ? null : category.id,
+                      ),
                     ),
                   ),
                 ),
@@ -234,19 +239,25 @@ class _ServicesScreenState extends State<ServicesScreen> {
                 _filterChip(
                   label: l10n.distanceUnder1km,
                   isSelected: _selectedMaxDistanceMeters == 1000,
-                  onTap: () => setState(() => _selectedMaxDistanceMeters = 1000),
+                  onTap: () => setState(
+                    () => _selectedMaxDistanceMeters = _selectedMaxDistanceMeters == 1000 ? null : 1000,
+                  ),
                 ),
                 const SizedBox(width: 8),
                 _filterChip(
                   label: l10n.distanceUnder2km,
                   isSelected: _selectedMaxDistanceMeters == 2000,
-                  onTap: () => setState(() => _selectedMaxDistanceMeters = 2000),
+                  onTap: () => setState(
+                    () => _selectedMaxDistanceMeters = _selectedMaxDistanceMeters == 2000 ? null : 2000,
+                  ),
                 ),
                 const SizedBox(width: 8),
                 _filterChip(
                   label: l10n.distanceUnder5km,
                   isSelected: _selectedMaxDistanceMeters == 5000,
-                  onTap: () => setState(() => _selectedMaxDistanceMeters = 5000),
+                  onTap: () => setState(
+                    () => _selectedMaxDistanceMeters = _selectedMaxDistanceMeters == 5000 ? null : 5000,
+                  ),
                 ),
               ],
             ),
@@ -271,7 +282,7 @@ class _ServicesScreenState extends State<ServicesScreen> {
                 return ListView.separated(
                   padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
                   itemCount: services.length,
-                  separatorBuilder: (_, _) => const SizedBox(height: 10),
+                  separatorBuilder: (_, __) => const SizedBox(height: 10),
                   itemBuilder: (context, index) {
                     final service = services[index];
                     final category = categories.firstWhere(
@@ -314,7 +325,7 @@ class _ServicesScreenState extends State<ServicesScreen> {
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
         decoration: BoxDecoration(
-          color: isSelected ? chipColor.withValues(alpha: 0.15) : Colors.white,
+          color: isSelected ? chipColor.withOpacity(0.15) : Colors.white,
           borderRadius: BorderRadius.circular(20),
           border: Border.all(color: isSelected ? chipColor : Colors.grey.shade300),
         ),
@@ -395,7 +406,7 @@ class _ServiceListItem extends StatelessWidget {
                     width: 44,
                     height: 44,
                     decoration: BoxDecoration(
-                      color: category.color.withValues(alpha: 0.12),
+                      color: category.color.withOpacity(0.12),
                       shape: BoxShape.circle,
                     ),
                     child: Icon(category.icon, color: category.color),

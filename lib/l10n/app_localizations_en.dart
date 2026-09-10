@@ -269,6 +269,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get youAreOffline => 'You\'re offline — showing saved data';
 
   @override
+  String get signOut => 'Sign Out';
+
+  @override
+  String get confirmSignOutTitle => 'Sign out?';
+
+  @override
+  String get confirmSignOutMessage =>
+      'You\'ll need to log in again to use the app.';
+
+  @override
   String get approve => 'Approve';
 
   @override
